@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="medication_synonyms">
+        <item>supplement</item>
+        <item>next serving</item>
+        <item>serving</item>
+        <item>vitamin</item>
+        <item>stack</item>
+    </string-array>
+</resources>

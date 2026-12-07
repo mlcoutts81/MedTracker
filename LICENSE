@@ -1,0 +1,19 @@
+SPDX-License-Identifier: GPL-3.0-or-later
+
+MedTracker — 100% Offline Medication, Supplement & Inhaler Tracker
+Copyright (C) 2026 Michael Coutts
+
+This project is free and open-source software licensed under the terms of the
+GNU General Public License, version 3 (GPL-3.0), or (at your option) any later
+version, as published by the Free Software Foundation.
+
+Key freedoms and obligations under GPL-3.0:
+- You may use, study, share, and modify this software freely for any purpose.
+- Any distributed copies or derivative works must remain under GPL-3.0 (or a
+  compatible license as permitted by GPL-3.0) and include complete corresponding
+  source code along with copyright and license notices.
+- This software is provided "AS IS", without warranty of any kind, express or
+  implied, to the maximum extent permitted by applicable law.
+
+Canonical GPL-3.0 license text:
+https://www.gnu.org/licenses/gpl-3.0.txt

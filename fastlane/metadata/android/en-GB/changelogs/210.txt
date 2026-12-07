@@ -1,0 +1,4 @@
+• F-Droid & IzzyOnDroid v2.1.0 release with zero network permissions and reproducible FOSS packaging.
+• Atomic transactional JSON & CSV backup restore with automatic duplicate detection and post-import alarm & widget sync.
+• Hardened exact-alarm and reboot/update rescheduling across Android 14–16.
+• Compact, scannable Material 3 Expressive Settings with Pure Black OLED and Dyslexia-Friendly Font support.

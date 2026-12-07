@@ -1,0 +1,20 @@
+MedTracker is a calm, 100% offline medication, vitamin, and asthma inhaler reminder app built with Material 3 Expressive for modern Android devices.
+
+<b>100% Offline &amp; Zero Network Permissions</b>
+• Requests zero internet, network-state, camera, legacy storage, or advertising ID permissions.
+• No accounts, no analytics SDKs, and no cloud telemetry—all schedules, supply counts, and adherence logs live strictly in a local SQLite database on your device.
+
+<b>Sub-2-Second Home Screen Quick-Logging</b>
+• Log due time slots in 1 tap straight from the resizable Material 3 Glance widget with a 5-second inline Undo.
+• Pin 1x1 launcher shortcuts for as-needed (PRN) medications and reliever inhalers without hitting a lock-screen wall.
+• Supports Android 16 Live Updates and Quick Settings tile logging.
+
+<b>Asthma Inhalers, Supplements &amp; PRN Cooldowns</b>
+• Multi-puff canister tracking with mcg / µg strength per inhalation or actuation and automatic multi-puff stock deduction.
+• Opt-in supply tracking so non-inventory items stay clutter-free, plus one-tap restock alerts and repeat-prescription checklists.
+• Live hourly spacing and 24-hour maximum dose safety timers for as-needed (PRN) medications.
+
+<b>Accessible Material 3 Expressive Design</b>
+• Dynamic Color, Pure Black (#000000) OLED dark mode, and an optional Dyslexia-Friendly Font.
+• Follows your Android system 12-hour / 24-hour clock and regional calendar week-start day automatically.
+• Portable local JSON full backups and CSV spreadsheet import/export via the Android Storage Access Framework.

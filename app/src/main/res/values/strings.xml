@@ -1,0 +1,27 @@
+<resources>
+    <string name="notification_channel_name">Medication Reminders</string>
+    <string name="notification_channel_description">Exact-time local medication reminders with Take and Snooze actions</string>
+    <string name="live_update_channel_name">Live Dose Updates</string>
+    <string name="live_update_channel_description">Live status chip and lock-screen countdown for imminent and overdue medication doses</string>
+    <string name="refill_alert_channel_name">Refill &amp; Low Stock Reminders</string>
+    <string name="refill_alert_channel_description">Automatic alerts when medication pill stock drops to or below your refill threshold</string>
+    <string name="action_take">Take</string>
+    <string name="action_snooze">Snooze</string>
+    <string name="action_mark_taken">Mark Taken</string>
+    <string name="action_snooze_15m">Snooze 15m</string>
+    <string name="action_snooze_30m">Snooze 30m</string>
+    <string name="action_restock_30">Restock +30</string>
+    <string name="action_refill_online">Refill Online</string>
+    <string name="tab_today">Today</string>
+    <string name="tab_calendar">Calendar</string>
+    <string name="tab_medications">Medications</string>
+    <string name="tab_settings">Settings</string>
+    <string name="tab_backup">Settings</string>
+    <string name="widget_name">Next Medication</string>
+    <string name="widget_description">High-contrast quick action button to mark your next due medication dose as taken</string>
+    <string name="widget_preview_time" translatable="false">08:00</string>
+    <string name="widget_preview_subtitle">2 meds</string>
+    <string name="shortcut_log_short">Log Next Due</string>
+    <string name="shortcut_log_long">Log Next Due Medication Slot</string>
+    <string name="tile_label_next_med">Next Med</string>
+</resources>

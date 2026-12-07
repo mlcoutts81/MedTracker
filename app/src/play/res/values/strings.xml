@@ -1,0 +1,27 @@
+<resources>
+    <string name="notification_channel_name">Supplement Reminders</string>
+    <string name="notification_channel_description">Exact-time local supplement and wellness routine reminders with Take and Snooze actions</string>
+    <string name="live_update_channel_name">Live Serving Updates</string>
+    <string name="live_update_channel_description">Live status chip and lock-screen countdown for upcoming supplement servings</string>
+    <string name="refill_alert_channel_name">Tub &amp; Low Supply Reminders</string>
+    <string name="refill_alert_channel_description">Automatic alerts when supplement tub or bottle supply drops to or below your restock threshold</string>
+    <string name="action_take">Take</string>
+    <string name="action_snooze">Snooze</string>
+    <string name="action_mark_taken">Log Serving</string>
+    <string name="action_snooze_15m">Snooze 15m</string>
+    <string name="action_snooze_30m">Snooze 30m</string>
+    <string name="action_restock_30">Restock +30</string>
+    <string name="action_refill_online">Restock</string>
+    <string name="tab_today">Today</string>
+    <string name="tab_calendar">Calendar</string>
+    <string name="tab_medications">Stack</string>
+    <string name="tab_settings">Settings</string>
+    <string name="tab_backup">Settings</string>
+    <string name="widget_name">Next Supplement</string>
+    <string name="widget_description">High-contrast quick action button to log your next scheduled supplement serving</string>
+    <string name="widget_preview_time" translatable="false">08:00</string>
+    <string name="widget_preview_subtitle">2 supplements</string>
+    <string name="shortcut_log_short">Log Next Serving</string>
+    <string name="shortcut_log_long">Log Next Scheduled Supplement Slot</string>
+    <string name="tile_label_next_med">Next Serving</string>
+</resources>

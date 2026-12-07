@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!--
+      Pixel Launcher Themed Icons monochrome layer (#FF000000 fill, 100% transparent cutouts).
+      Matches ic_launcher_foreground silhouette inside the 26..82 optical safe zone:
+        1. -45° stadium capsule: solid lower-left half + 3.5dp stroked upper-right half
+           with a 2.5dp circular cutout ring around the bottom-right adherence badge.
+        2. Bottom-right circular badge with transparent evenOdd rounded checkmark cutout.
+    -->
+
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M 50.41,32.73 L 32.73,50.41 A 12.20,12.20 0 1,0 49.99,67.67 L 50.86,66.80 A 14.00,14.00 0 0,1 54.80,54.80 L 44.05,44.05 L 52.89,35.21 A 8.70,8.70 0 0,1 65.19,47.51 L 61.67,51.03 A 14.00,14.00 0 0,1 66.80,50.86 L 67.67,49.99 A 12.20,12.20 0 1,0 50.41,32.73 Z" />
+
+    <path
+        android:fillColor="#FF000000"
+        android:fillType="evenOdd"
+        android:pathData="M 64.70,53.20 A 11.50,11.50 0 1,1 64.70,76.20 A 11.50,11.50 0 1,1 64.70,53.20 Z M 61.01,63.68 L 63.10,65.77 L 68.65,60.22 A 1.65,1.65 0 0,1 70.98,62.55 L 64.27,69.27 A 1.65,1.65 0 0,1 61.93,69.27 L 58.68,66.01 A 1.65,1.65 0 1,1 61.01,63.68 Z" />
+
+</vector>

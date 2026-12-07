@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Automatic Day/Night Widget Tokens (Dark Mode overrides for AppThemeMode.SYSTEM) -->
+    <color name="widget_bg_surface">@color/widget_bg_dynamic_surface</color>
+    <color name="widget_on_surface">@color/widget_on_dynamic_surface</color>
+    <color name="widget_accent_surface">@color/widget_accent_dynamic_surface</color>
+    <color name="widget_bg_dynamic_surface">@android:color/system_accent2_800</color>
+    <color name="widget_on_dynamic_surface">@android:color/system_accent2_100</color>
+    <color name="widget_accent_dynamic_surface">@android:color/system_accent1_200</color>
+
+    <color name="widget_bg_tinted_primary">@android:color/system_accent1_700</color>
+    <color name="widget_on_tinted_primary">@android:color/system_accent1_100</color>
+    <color name="widget_accent_tinted_primary">@android:color/system_accent1_200</color>
+
+    <color name="widget_chip_bg">@android:color/system_accent1_200</color>
+    <color name="widget_chip_on_bg">@android:color/system_accent1_800</color>
+
+    <color name="widget_bg_oled">#FF000000</color>
+    <color name="widget_on_oled">@android:color/system_accent1_100</color>
+    <color name="widget_accent_oled">@android:color/system_accent1_200</color>
+
+    <color name="widget_bg_overdue">#FF8C1D18</color>
+    <color name="widget_on_overdue">#FFF9DEDC</color>
+    <color name="widget_chip_overdue_bg">#FFF2B8B5</color>
+    <color name="widget_chip_overdue_on_bg">#FF601410</color>
+</resources>

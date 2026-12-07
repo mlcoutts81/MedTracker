@@ -1,0 +1,56 @@
+# IntelliJ / Android Studio
+*.iml
+.idea/caches
+.idea/libraries
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+.idea/deploymentTargetDropDown.xml
+.idea/render.experimental.xml
+
+# Gradle & Kotlin build outputs
+.gradle/
+.kotlin/
+/build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Local environment & signing secrets (NEVER commit)
+/local.properties
+local.properties
+keystore.properties
+*.jks
+*.keystore
+*.p12
+*.pem
+
+# Built binaries & OS metadata
+*.apk
+*.aab
+*.ap_
+*.dex
+.DS_Store
+Thumbs.db
+
+# Release build outputs & local IDE settings
+.idea/
+app/release/
+app/*/release/
+**/mapping.txt
+**/output-metadata.json
+
+# Release build outputs & local IDE settings
+.idea/
+app/release/
+app/*/release/
+**/mapping.txt
+**/output-metadata.json
+
+.idea/
+app/release/
+app/*/release/
+**/mapping.txt
+**/output-metadata.json

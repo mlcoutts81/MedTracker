@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="log_next_dose"
+        android:enabled="true"
+        android:icon="@drawable/ic_check_pill"
+        android:shortcutShortLabel="@string/shortcut_log_short"
+        android:shortcutLongLabel="@string/shortcut_log_long">
+
+        <intent
+            android:action="com.coutts.suppletrack.ACTION_QUICK_LOG_NEXT_DUE"
+            android:targetPackage="com.coutts.suppletrack"
+            android:targetClass="com.coutts.medtracker.ui.shortcuts.QuickShortcutTrampolineActivity" />
+
+        <capability-binding android:key="actions.intent.CREATE_THING">
+            <parameter-binding
+                android:key="thing.name"
+                android:value="@array/medication_synonyms" />
+        </capability-binding>
+    </shortcut>
+
+    <capability android:name="actions.intent.CREATE_THING">
+        <intent
+            android:action="com.coutts.suppletrack.ACTION_QUICK_LOG_NEXT_DUE"
+            android:targetPackage="com.coutts.suppletrack"
+            android:targetClass="com.coutts.medtracker.ui.shortcuts.QuickShortcutTrampolineActivity">
+            <parameter
+                android:name="thing.name"
+                android:key="thingName" />
+        </intent>
+    </capability>
+</shortcuts>
