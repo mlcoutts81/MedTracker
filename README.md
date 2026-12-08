@@ -16,8 +16,8 @@ MedTracker helps you stay on top of daily tablets, capsules, vitamins, multi-puf
 
 | Flavor | Application ID | Target Distribution | Notes |
 | :--- | :--- | :--- | :--- |
-| `foss` | `com.coutts.medtracker` | **F-Droid** | 100% pure open-source Kotlin/DEX build with zero proprietary libraries, zero native `.so` binaries, and `DependencyInfoBlock` disabled. |
-| `full` | `com.coutts.medtracker` | **GitHub Releases & IzzyOnDroid** | Full MedTracker feature set plus bundled on-device OCR label scanning (zero network). |
+| `foss` | `com.coutts.medtracker` | **F-Droid, GitHub Releases & Obtainium** | 100% pure open-source Kotlin/DEX build with zero proprietary libraries, zero native `.so` binaries, and `DependencyInfoBlock` disabled. |
+| `full` | `com.coutts.medtracker` | **GitHub Releases & Obtainium** | Full MedTracker feature set plus bundled on-device OCR label scanning (zero network). |
 | `play` | `com.coutts.suppletrack` | **Google Play (`SuppleTrack`)** | Non-clinical vitamin, supplement, and daily wellness routine edition. |
 
 ## Building from Source
@@ -28,13 +28,8 @@ Requires JDK 17+ and the Android SDK (`compileSdk 37.1`, `targetSdk 36`, `minSdk
 # Pure FOSS release APK (no keystore required — outputs unsigned APK when keystore.properties is absent)
 ./gradlew assembleFossRelease
 
-# Full GitHub / IzzyOnDroid release APK
+# Full GitHub release APK
 ./gradlew assembleFullRelease
 
 # Run unit tests across flavors
 ./gradlew testFullReleaseUnitTest testFossReleaseUnitTest testPlayReleaseUnitTest
-```
-
-## License
-
-Licensed under **GPL-3.0-or-later**. See [LICENSE](LICENSE) for details.
